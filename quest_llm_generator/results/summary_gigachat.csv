@@ -1,0 +1,2 @@
+﻿model,total,json_valid_pct,all_fields_pct,world_consistent_pct,mean_rouge_l,mean_latency_s
+gigachat,20,85.0,5.0,85.0,0.0874,1.83

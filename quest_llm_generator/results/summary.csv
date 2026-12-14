@@ -1,0 +1,4 @@
+﻿model,total,json_valid_pct,all_fields_pct,world_consistent_pct,mean_rouge_l,mean_latency_s
+yandexgpt,20,100.0,100.0,100.0,0.126,6.95
+qwen,20,100.0,100.0,100.0,0.0919,2.85
+gigachat,20,100.0,10.0,95.0,0.0838,2.62
